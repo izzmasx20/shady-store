@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <title>shady store</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body class="bg-gray-50">
+    <header class="bg-[white] lg:shadow-md sticky top-0">
+      <nav
+        class="max-w-[1240px] mx-auto px-4 py-6 flex justify-between items-center"
+      >
+        <div class="flex gap-8 justify-between">
+          <div class="md:hidden">
+            <a href=""><i class="bi bi-list text-3xl"></i></a>
+          </div>
+          <div class="flex justify-center justify-end hidden md:block">
+            <a
+              href="#"
+              class="text-gray-800 bg-gray-200 px-7 py-3 font-semibold rounded-sm"
+              >LOGO</a
+            >
+          </div>
+        </div>
+        <div class="flex gap-8 justify-between ml-auto lg:block lg:flex-row">
+          <div class="hidden md:flex gap-8 ml-auto lg:flex-row font-semibold">
+            <a href="#" class="hover:text-[green]">Offer</a>
+            <a href="#" class="hover:text-green-600">Need Help</a>
+            <a href="#" class="bg-green-600 text-white px-3 py-2 rounded-xl"
+              >Join</a
+            >
+          </div>
+          <div class="flex justify-center justify-end md:hidden">
+            <a
+              href="#"
+              class="text-gray-800 bg-gray-200 px-7 py-3 font-semibold rounded-sm"
+              >LOGO</a
+            >
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="bg-gray-50">
+      <section class="max-w-[1240px] mx-auto px-4 py-6">
+        <div class="lg:hidden flex justify-center sticky top-20">
+          <a
+            href=""
+            class="bg-gray-600 px-4 py-2 text-white w-full text-center"
+          >
+            <i class="bi bi-funnel">Filter Product</i></a
+          >
+        </div>
+        <h1 class="font-semibold text-4xl text-center mt-4">
+          Special Offers & Deals
+        </h1>
+        <p class="text-center mt-3">
+          Discover amazing deals, flash sales, and exclusive offers on fresh
+          groceries and <br />
+          household items
+        </p>
+        <div
+          class="flex flex-col md:flex-row justify-between items-center gap-5"
+        >
+          <div
+            class="py-8 px-2 bg-white rounded-xl border border-gray-200 shadow-sm w-full"
+          >
+            <h3 class="text-center text-green-600 font-semibold text-3xl">4</h3>
+            <p class="text-center">Active Offers</p>
+          </div>
+          <div
+            class="py-8 px-2 bg-white rounded-xl border border-gray-200 shadow-sm w-full"
+          >
+            <h3 class="text-center text-2xl font-semibold text-green-600">
+              50%
+            </h3>
+            <p class="text-center">Max Discount</p>
+          </div>
+          <div
+            class="py-8 px-2 bg-white rounded-xl border border-gray-200 shadow-sm w-full"
+          >
+            <h3 class="text-center text-2xl text-red-600 font-semibold">2</h3>
+            <p class="text-center">Hot Deals</p>
+          </div>
+          <div
+            class="py-8 px-2 bg-white rounded-xl border border-gray-200 shadow-sm w-full"
+          >
+            <h3 class="text-2xl font-semibold text-center text-blue-500">2</h3>
+            <p class="text-center">New Offers</p>
+          </div>
+        </div>
+      </section>
+      <section class="max-w-[1240px] mx-auto px-4 py-6">
+        <div
+          class="flex flex-col items-center justify-center md:flex-row gap-3 lg:gap-65 py-6 px-4 bg-white rounded-xl border border-gray-200 shadow-sm text-black"
+        >
+          <div>
+            <input
+              type="search"
+              placeholder="Search Oder"
+              class="bg-white rounded-xl border border-gray-200 shadow-sm text-black py-2 px-5"
+            />
+          </div>
+          <div
+            class="flex flex-col justify-center items-center md:flex-row gap-3"
+          >
+            <button
+              class="bg-white rounded-xl border border-gray-200 shadow-sm text-black px-4 py-2"
+            >
+              All Offers
+            </button>
+            <button
+              class="bg-white rounded-xl border border-gray-200 shadow-sm text-black px-4 py-2"
+            >
+              Newest First
+            </button>
+            <button
+              class="bg-white rounded-xl border border-gray-200 shadow-sm text-black px-3 py-2 gap-2"
+            >
+              More Filter <i class="bi bi-funnel"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="max-w-[1240px] mx-auto px-4 py-6 mt-3">
+        <div
+          class="flex flex-col md:flex-row items-center gap-5 justify-center flex-wrap"
+        >
+          <div
+            class="py-3 px-2 bg-white rounded-xl border border-gray-200 shadow-sm sd:w-full"
+          >
+            <div class="flex items-center justify-between">
+              <div class="flex gap-2">
+                <h3
+                  class="bg-blue-200 px-3 rounded-xl text-blue-500 font-semibold"
+                >
+                  New
+                </h3>
+                <h3
+                  class="bg-red-200 px-3 rounded-xl text-red-500 font-semibold"
+                >
+                  Hot
+                </h3>
+              </div>
+              <div class="flex gap-3">
+                <i class="bi bi-heart"></i>
+                <i class="bi bi-share"></i>
+              </div>
+            </div>
+            <div>
+              <h1 class="text-3xl text-center">🎯</h1>
+              <h3 class="text-center font-semibold mt-4">Cherry Blast</h3>
+              <p class="text-center mt-8">Fresh cherries at 25% off</p>
+            </div>
+            <div class="flex justify-center mt-3 gap-2">
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Cherries
+              </button>
+
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Flash Sales
+              </button>
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Limited Time
+              </button>
+            </div>
+
+            <div class="mt-3 mb-3 text-center">
+              <button
+                class="text-center bg-green-200 rounded-xl px-2 py-1 text-green-600"
+              >
+                25% OFF
+              </button>
+            </div>
+            <div class="mb-3 text-center">
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Fruits & Vegetables
+              </button>
+            </div>
+            <div class="text-center">
+              <button class="bg-red-200 rounded-xl px-2 py-1 text-red-600">
+                Expired
+              </button>
+            </div>
+
+            <div class="flex gap-3 justify-center items-center mt-4">
+              <div
+                class="flex bg-green-600 px-5 py-3 text-white rounded-xl gap-3"
+              >
+                <i class="bi bi-cart"></i>
+                <button>Shop Now</button>
+              </div>
+              <div
+                class="flex bg-white rounded-xl border border-gray-200 shadow-sm text-black px-5 py-3 gap-3"
+              >
+                <i class="bi bi-tag"></i>
+                <button>View Products</button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="py-3 px-2 bg-white rounded-xl border border-gray-200 shadow-sm sd:w-full"
+          >
+            <div class="flex items-center justify-between">
+              <div class="flex gap-2">
+                <h3
+                  class="bg-blue-200 px-3 rounded-xl text-blue-500 font-semibold"
+                >
+                  New
+                </h3>
+                <h3
+                  class="bg-red-200 px-3 rounded-xl text-red-500 font-semibold"
+                >
+                  Hot
+                </h3>
+              </div>
+              <div class="flex gap-3">
+                <i class="bi bi-heart"></i>
+                <i class="bi bi-share"></i>
+              </div>
+            </div>
+            <div>
+              <h1 class="text-3xl text-center">🎯</h1>
+              <h3 class="text-center font-semibold mt-4">Cherry Blast</h3>
+              <p class="text-center mt-8">Fresh cherries at 25% off</p>
+            </div>
+            <div class="flex mt-3 gap-2">
+              <button
+                class="text-center justify-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                cherries
+              </button>
+
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Flash Sales
+              </button>
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Limited Time
+              </button>
+            </div>
+
+            <div class="mt-3 mb-3 text-center">
+              <button
+                class="text-center bg-green-200 rounded-xl px-2 py-1 text-green-600"
+              >
+                25% OFF
+              </button>
+            </div>
+            <div class="mb-3 text-center">
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Fruits & Vegetables
+              </button>
+            </div>
+            <div class="text-center">
+              <button class="bg-red-200 rounded-xl px-2 py-1 text-red-600">
+                Expired
+              </button>
+            </div>
+
+            <div class="flex gap-3 justify-center items-center mt-4">
+              <div
+                class="flex bg-green-600 px-5 py-3 text-white rounded-xl gap-3"
+              >
+                <i class="bi bi-cart"></i>
+                <button>Shop Now</button>
+              </div>
+              <div
+                class="flex bg-white rounded-xl border border-gray-200 shadow-sm text-blackpx-5 py-3 gap-3"
+              >
+                <i class="bi bi-tag"></i>
+                <button>View Products</button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="py-3 px-2 bg-white rounded-xl border border-gray-200 shadow-sm sd:w-full"
+          >
+            <div class="flex items-center justify-between">
+              <div class="flex gap-2">
+                <h3
+                  class="bg-blue-200 px-3 rounded-xl text-blue-500 font-semibold"
+                >
+                  New
+                </h3>
+                <h3
+                  class="bg-red-200 px-3 rounded-xl text-red-500 font-semibold"
+                >
+                  Hot
+                </h3>
+              </div>
+              <div class="flex gap-3">
+                <i class="bi bi-heart"></i>
+                <i class="bi bi-share"></i>
+              </div>
+            </div>
+            <div>
+              <h1 class="text-3xl text-center">🎯</h1>
+              <h3 class="text-center font-semibold mt-4">Cherry Blast</h3>
+              <p class="text-center mt-8">Fresh cherries at 25% off</p>
+            </div>
+            <div class="flex mt-3 gap-2">
+              <button
+                class="text-center justify-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                cherries
+              </button>
+
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Flash Sales
+              </button>
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Limited Time
+              </button>
+            </div>
+
+            <div class="mt-3 mb-3 text-center">
+              <button
+                class="text-center bg-green-200 rounded-xl px-2 py-1 text-green-600"
+              >
+                25% OFF
+              </button>
+            </div>
+            <div class="mb-3 text-center">
+              <button
+                class="text-center px-2 py-1 bg-white rounded-xl border border-gray-200 shadow-sm text-black"
+              >
+                Fruits & Vegetables
+              </button>
+            </div>
+            <div class="text-center">
+              <button class="bg-red-200 rounded-xl px-2 py-1 text-red-600">
+                Expired
+              </button>
+            </div>
+
+            <div class="flex gap-3 justify-center items-center mt-4">
+              <div
+                class="flex bg-green-600 px-5 py-3 text-white rounded-xl gap-3"
+              >
+                <i class="bi bi-cart"></i>
+                <button>Shop Now</button>
+              </div>
+              <div
+                class="flex px-5 py-3 bg-white rounded-xl border border-gray-200 shadow-sm text-black gap-3"
+              >
+                <i class="bi bi-tag"></i>
+                <button>View Products</button>
+              </div>
+            </div>
+          </div>
+          <div
+            class="py-3 px-2 bg-white rounded-xl border border-gray-200 shadow-sm sd:w-full"
+          >
+            <div class="flex items-center justify-between">
+              <div class="flex gap-2">
+                <h3
+                  class="bg-blue-200 px-3 rounded-xl text-blue-500 font-semibold"
+                >
+                  New
+                </h3>
+                <h3
+                  class="bg-red-200 px-3 rounded-xl text-red-500 font-semibold"
+                >
+                  Hot
+                </h3>
+              </div>
+              <div class="flex gap-3">
+                <i class="bi bi-heart"></i>
+                <i class="bi bi-share"></i>
+              </div>
+            </div>
+            <div>
+              <h1 class="text-3xl text-center">🎯</h1>
+              <h3 class="text-center font-semibold mt-4">Cherry Blast</h3>
+              <p class="text-center mt-8">Fresh cherries at 25% off</p>
+            </div>
+            <div class="flex mt-3 gap-2">
+              <button
+                class="text-center justify-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                cherries
+              </button>
+
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Flash Sales
+              </button>
+              <button
+                class="text-center bg-white rounded-xl border border-gray-200 shadow-sm text-black px-2 py-1"
+              >
+                Limited Time
+              </button>
+            </div>
+
+            <div class="mt-3 mb-3 text-center">
+              <button
+                class="text-center bg-green-200 rounded-xl px-2 py-1 text-green-600"
+              >
+                15% OFF
+              </button>
+            </div>
+            <div class="mb-3 text-center">
+              <button
+                class="text-center px-2 py-1 bg-white rounded-xl border border-gray-200 shadow-sm text-black"
+              >
+                Fruits & Vegetables
+              </button>
+            </div>
+            <div class="text-center">
+              <button class="bg-red-200 rounded-xl px-2 py-1 text-red-600">
+                Expired
+              </button>
+            </div>
+
+            <div class="flex gap-3 justify-center items-center mt-4">
+              <div
+                class="flex bg-green-600 px-5 py-3 text-white rounded-xl gap-3"
+              >
+                <i class="bi bi-cart"></i>
+                <button>Shop Now</button>
+              </div>
+              <div
+                class="flex px-5 py-3 bg-white rounded-xl border border-gray-200 shadow-sm text-black gap-3"
+              >
+                <i class="bi bi-tag"></i>
+                <button>View Products</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div
+        class="max-w-[1240px] mx-auto px-4 py-6 bg-green-900 rounded-xl text-white"
+      >
+        <h2 class="font-semibold text-center text-2xl mt-8">
+          Never Miss a Deal!
+        </h2>
+        <p class="text-center mt-4">
+          Subscribe to our newsletter and be the first to know about exclusive
+          offers and flash sales
+        </p>
+        <div
+          class="flex flex-col md:flex-row justify-center gap-3 border-Stone-50 mt-4"
+        >
+          <label for="email"></label>
+          <input
+            type="email"
+            placeholder="email"
+            required
+            class="bg-white text-black mr-2 py-2 px-7 border-none rounded-xl"
+          />
+          <button class="bg-white text-green-600 py-2 px-4 rounded-xl">
+            Subscribe
+          </button>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
